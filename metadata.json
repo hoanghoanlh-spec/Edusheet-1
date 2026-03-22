@@ -1,0 +1,7 @@
+{
+  "name": "EduSheet ",
+  "description": "Tạo phiếu học tập thông minh",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
